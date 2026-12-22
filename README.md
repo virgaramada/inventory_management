@@ -1,5 +1,7 @@
 # Sistem Manajemen Inventory Toko Perlengkapan Bayi
 
+[![C/C++ CI](https://github.com/virgaramada/inventory_management/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/virgaramada/inventory_management/actions/workflows/c-cpp.yml)
+
 Aplikasi berbasis konsol (CLI) dalam bahasa **C (C11)** untuk mengelola daftar inventori toko perlengkapan bayi secara mudah, ringan, dan persisten menggunakan penyimpanan file teks (`inventory.txt`).
 
 ---
