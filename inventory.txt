@@ -1,0 +1,5 @@
+Baju|Jumper Bayi Katun|Bahan katun organik lembut ukuran 0-6 bulan|65000
+Diapers|Popok Perekat NB Isi 44|Daya serap tinggi untuk bayi baru lahir|72000
+Maternity|Bantal Menyusui Ergonomis|Menopang posisi bayi saat menyusui|145000
+Mainan|Mainan Kerincingan Bayi|Plastik bebas BPA aman digigit|35000
+Asesories|Topi Rajut Bayi Hangat|Cocok untuk bayi usia 0-12 bulan|28000
