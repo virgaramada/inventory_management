@@ -28,7 +28,7 @@ inventory_bayi/
 ├── main.c                                     # Entry point aplikasi dan perulangan menu interaktif
 ├── Makefile                                   # Skrip otomasi kompilasi proyek
 ├── README.md                                  # Dokumentasi penggunaan proyek
-└── ADR-dan-Spesifikasi-Inventory-Bayi.md      # Dokumen keputusan arsitektur & spesifikasi teknis
+└── docs/adr/ADR-dan-Spesifikasi-Inventory-Bayi.md      # Dokumen keputusan arsitektur & spesifikasi teknis
 ```
 
 ---
