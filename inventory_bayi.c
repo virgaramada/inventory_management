@@ -328,3 +328,24 @@ int main() {
         } else {
             // Cek shortcut huruf
             char huruf = tolower((char)tombol);
+        if (huruf == 't') { sorotan = 0; pilihanEksekusi = 0; }
+        else if (huruf == 'u') { sorotan = 1; pilihanEksekusi = 1; }
+        else if (huruf == 'h') { sorotan = 2; pilihanEksekusi = 2; }
+        else if (huruf == 'l') { sorotan = 3; pilihanEksekusi = 3; }
+        else if (huruf == 'k') { sorotan = 4; pilihanEksekusi = 4; }
+       }
+       if (pilihanEksekusi != -1) {
+          switch (pilihanEksekusi) {
+          case 0: tambahData(); break;
+          case 1: ubahData(); break;
+          case 2: hapusData(); break;
+          case 3: tampilkanData(1); break;
+          case 4:
+               CLEAR_SCREEN();
+               printf("Terima kasih! Data tersimpan aman di '%s'.\n", FILE_NAME);
+               return 0;
+           }
+        }
+     }
+    return 0;
+  }
