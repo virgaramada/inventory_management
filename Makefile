@@ -1,7 +1,7 @@
 CC      = clang
 CFLAGS  = -Wall -Wextra -std=c11 -g
 TARGET  = inventory_bayi
-SRCS    = main.c inventory.c
+SRCS    = main.c inventory.c inventory_bayi.c
 OBJS    = $(SRCS:.c=.o)
 HDRS    = inventory.h
 
