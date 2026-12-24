@@ -37,7 +37,7 @@ const char *DAFTAR_KELOMPOK[] = {
 const int TOTAL_KELOMPOK = 5;
 
 // --- FUNGSI INPUT KEYBOARD LINTAS PLATFORM (PANAH & SHORTCUT) ---
-int bacaTombol() {
+int bacaTombol(void) {
 #ifdef _WIN32
     int ch = _getch();
     if (ch == 0 || ch == 224) {
@@ -71,7 +71,7 @@ int bacaTombol() {
 }
 
 // --- FUNGSI MANAJEMEN FILE TEKS ---
-void muatDataDariFile() {
+void muatDataDariFile(void) {
     FILE *file = fopen(FILE_NAME, "r");
     if (file == NULL) return;
 
@@ -98,7 +98,7 @@ void muatDataDariFile() {
     fclose(file);
 }
 
-void simpanDataKeFile() {
+void simpanDataKeFile(void) {
     FILE *file = fopen(FILE_NAME, "w");
     if (file == NULL) {
         printf("\n[ERROR] Gagal menyimpan data ke %s!\n", FILE_NAME);
@@ -140,7 +140,7 @@ void pilihKelompok(char *tujuan) {
     }
 }
 
-void tungguEnter() {
+void tungguEnter(void) {
     printf("\nTekan ENTER untuk kembali ke menu utama...");
     while (bacaTombol() != 1003);
 }
@@ -171,7 +171,7 @@ void tampilkanData(int jeda) {
     if (jeda) tungguEnter();
 }
 
-void tambahData() {
+void tambahData(void) {
     CLEAR_SCREEN();
     printf("=== TAMBAH DATA PERLENGKAPAN BAYI ===\n");
     if (jumlahItem >= MAX_ITEMS) {
@@ -203,7 +203,7 @@ void tambahData() {
     tungguEnter();
 }
 
-void ubahData() {
+void ubahData(void) {
     tampilkanData(0);
     if (jumlahItem == 0) {
         tungguEnter();
@@ -253,7 +253,7 @@ void ubahData() {
     tungguEnter();
 }
 
-void hapusData() {
+void hapusData(void) {
     tampilkanData(0);
     if (jumlahItem == 0) {
         tungguEnter();
@@ -285,7 +285,7 @@ void hapusData() {
 }
 
 // --- MENU UTAMA INTERAKTIF ---
-int main() {
+int main(void) {
     muatDataDariFile();
 
     const char *opsiMenu[] = {

@@ -1,5 +1,11 @@
-CC      = clang
-CFLAGS  = -Wall -Wextra -std=c11 -g
+UNAME_S := $(shell uname -s)
+ifeq ($(UNAME_S),Darwin)
+    CC ?= clang
+else
+    CC ?= gcc
+endif
+
+CFLAGS  = -Wall -Wextra -Wpedantic -std=c11 -g
 TARGET  = inventory_bayi
 SRCS    = main.c inventory.c
 OBJS    = $(SRCS:.c=.o)
