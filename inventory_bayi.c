@@ -3,6 +3,8 @@
 #include <string.h>
 #include <ctype.h>
 
+// --- Original: single file source --- 
+
 #ifdef _WIN32
     #include <conio.h>
     #define CLEAR_SCREEN() system("cls")
