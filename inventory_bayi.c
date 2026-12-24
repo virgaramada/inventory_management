@@ -336,16 +336,16 @@ int main() {
        }
        if (pilihanEksekusi != -1) {
           switch (pilihanEksekusi) {
-          case 0: tambahData(); break;
-          case 1: ubahData(); break;
-          case 2: hapusData(); break;
-          case 3: tampilkanData(1); break;
-          case 4:
-               CLEAR_SCREEN();
-               printf("Terima kasih! Data tersimpan aman di '%s'.\n", FILE_NAME);
-               return 0;
+             case 0: tambahData(); break;
+             case 1: ubahData(); break;
+             case 2: hapusData(); break;
+             case 3: tampilkanData(1); break;
+             case 4:
+                  CLEAR_SCREEN();
+                  printf("Terima kasih! Data tersimpan aman di '%s'.\n", FILE_NAME);
+                  return 0;
            }
         }
      }
     return 0;
-  }
+}
